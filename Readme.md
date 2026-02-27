@@ -3,6 +3,6 @@ I dont know how I didnt to docker but I did docker long time ago and didnt do th
 If you dont want to do docker its perfectly fine but figure out what packages needed
 
 Run
-python3 lane_generator.py
-python3 main_centerline.py
-python3 visualization_tool.py
+```python3 lane_generator.py```
+```python3 main_centerline.py```
+```python3 visualization_tool.py```
